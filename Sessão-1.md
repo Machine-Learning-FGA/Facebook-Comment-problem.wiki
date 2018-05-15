@@ -20,4 +20,4 @@ Todo o grupo estave presente.
 
 ### Abordagem inicial do grupo
 
-A discussão foi acerca do contato inicial com o novo problema. Definiu-se que toda a equipe deveria baixar a base de dados fornecida e observar a sua composição, a fim de encontrar características que possam dificultar a  resolução do problema apresentado. Assim, para a próxima reunião, dia 08/05/2018, espera-se que sejam levantados possíveis problemas observados.
+A discussão foi acerca do contato inicial com o novo problema, sendo este relacionado ao estudo socioeconômico da Índia. Definiu-se que toda a equipe deveria baixar a base de dados fornecida e observar a sua composição, a fim de encontrar características que possam dificultar a  resolução do problema apresentado. Assim, para a próxima reunião, dia 08/05/2018, espera-se que sejam levantados possíveis problemas observados.
